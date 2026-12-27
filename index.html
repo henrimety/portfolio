@@ -220,7 +220,7 @@
               </div>
               <div class="job-story">
                 <p class="story-label">Story: SSO migration and missing attributes</p>
-                <p>During an SSO migration as part of moving university identity providers to Azure Federation, SSO, and CAS Server, clients provided their metadata file for the integration. I used a SAML tracer to follow the assertion through the flow. The trace showed the problem was missing attributes, which pointed to the attribute mapping rather than the transport or authentication flow. That narrowed the fix to a specific mapping issue instead of a broad authentication failure.</p>
+                <p>During an SSO migration as part of moving university identity providers to Azure Federation, SSO, and CAS Server, clients provided their metadata file for the integration. I extracted the entity ID and Assertion URL from the metadata to configure the SAML application endpoint. I used a SAML tracer to follow the assertion through the flow. The trace showed the problem was missing attributes, which pointed to the attribute mapping rather than the transport or authentication flow. That narrowed the fix to a specific mapping issue instead of a broad authentication failure.</p>
               </div>
             </div>
           </li>
