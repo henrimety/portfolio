@@ -218,6 +218,10 @@
                 <p class="story-label">Story: Banner cloud upgrade and ORDS</p>
                 <p>During a Banner cloud upgrade, the ORDS integration between Banner and the TouchNet system failed because a required stored procedure was missing. Students could not access their data or log in, which put the client workload at risk. I traced the request from its origin through Banner to ORDS, reviewed the relevant logs, endpoints, credentials, and network path, and isolated the fault to the missing stored procedure. I coordinated with the ERP DBA team, the vendor, and the Network team, tested the correction in a test environment, and confirmed the integration was stable before the production cutover. I then documented the check and fix so the next team could reproduce it.</p>
               </div>
+              <div class="job-story">
+                <p class="story-label">Story: SSO migration and missing attributes</p>
+                <p>During an SSO migration as part of moving university identity providers to Azure Federation, SSO, and CAS Server, I used a SAML tracer to follow the assertion through the flow. The trace showed the problem was missing attributes, which pointed to the attribute mapping rather than the transport or authentication flow. That narrowed the fix to a specific mapping issue instead of a broad authentication failure.</p>
+              </div>
             </div>
           </li>
 
