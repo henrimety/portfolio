@@ -847,6 +847,31 @@ ul {
   color: var(--brass-2);
 }
 
+.job-story {
+  margin-top: 18px;
+  padding: 18px 20px;
+  border: 1px solid rgba(244, 239, 228, 0.14);
+  border-left: 2px solid var(--brass-2);
+  border-radius: 10px;
+  background: rgba(244, 239, 228, 0.04);
+}
+
+.story-label {
+  margin: 0 0 8px;
+  color: #d8c19a;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.job-story p {
+  margin: 0;
+  color: #d6ddd0;
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
 .edu-strip {
   display: flex;
   flex-wrap: wrap;
