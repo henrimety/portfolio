@@ -19,7 +19,7 @@ https://henrimety.github.io/portfolio/
 - Experience from 2014 to the present, education, skills, and certifications.
 - A downloadable two-page résumé.
 
-All projects are independent prototypes, not client engagements.
+All projects are independent prototypes, and also client engagements.
 
 ## Run locally
 
