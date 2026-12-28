@@ -9,11 +9,13 @@ https://henrimety.github.io/portfolio/
 ## What is here
 
 - A short professional summary and focus areas.
-- Four independent prototypes with live demos and source links:
+- Six independent prototypes with live demos and source links:
   - [Matriot Guest App](https://github.com/henrimety/matriot-guest-app) — guest journey for the Marriott Savannah Riverfront, with live weather, real rates, a digital key, in-room dining, concierge actions, and an OpenStreetMap map.
   - [NorthStar Payments](https://github.com/henrimety/northstar-payments) — interchange-plus marketing site plus an interactive merchant app with statement review, test payments, ledger, concierge, and account views.
   - [Ironwood](https://github.com/henrimety/ironwood) — AI and cloud consulting practice site with service lines, a cost explorer, and an assistant.
   - [Clearpath](https://github.com/henrimety/tax-services-app) — a guided tax estimate flow that explains federal tax, self-employment tax, credits, and the resulting refund or balance.
+  - [Grounded Docs](https://github.com/henrimety/rag-qa-lab) — a local, citation-first document Q&A assistant with hybrid retrieval, grounded answers, and an evaluation dashboard.
+  - [Agent City](https://github.com/henrimety/agent-city) — a small Three.js city where eleven project builds become colored buildings and every file becomes a color-coded car; it includes a plaza, park, market, transit stop, traffic, day/night lighting, and drag/scroll camera controls.
 - Experience from 2014 to the present, education, skills, and certifications.
 - A downloadable two-page résumé.
 

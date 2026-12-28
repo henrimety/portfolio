@@ -719,6 +719,56 @@ ul {
   font-size: 0.92rem;
 }
 
+/* Builds behind Agent City */
+
+.builds {
+  margin: 0 0 16px;
+}
+
+.builds-title {
+  margin: 0 0 6px;
+  color: var(--muted);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.builds-title span {
+  color: var(--brass-dark);
+  margin-left: 4px;
+}
+
+.builds-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 3px 14px;
+}
+
+.build {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  color: var(--ink-2);
+  font-size: 0.73rem;
+  line-height: 1.45;
+}
+
+.build i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex: 0 0 auto;
+}
+
+.build b {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 0.66rem;
+  font-weight: 500;
+}
+
 /* Experience */
 
 .experience {
